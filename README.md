@@ -4,7 +4,7 @@ A lightweight, responsive image gallery built with HTML5 and CSS3, demonstrating
 
 ## Live Demo
 
-[View Image Gallery](https://saloni-1919.github.io/assignment/)
+[View Image Gallery](https://saloni-1919.github.io/Responsive-Image-Gallery/)
 
 ## Overview
 
